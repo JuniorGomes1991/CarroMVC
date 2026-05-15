@@ -8,7 +8,9 @@ var app = builder.Build();
 // Configure the HTTP request pipeline.
 if (!app.Environment.IsDevelopment())
 {
-    app.UseExceptionHandler("/Home/Error");
+    // Alterado de "/Home/Error" para uma rota genérica ou para o novo controller se criar uma página de erro nele
+    app.UseExceptionHandler("/Produtos/Error"); 
+    
     // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
     app.UseHsts();
 }
@@ -20,10 +22,10 @@ app.UseAuthorization();
 
 app.MapStaticAssets();
 
+// Alterado o padrão de {controller=Home} para {controller=Produtos}
 app.MapControllerRoute(
     name: "default",
-    pattern: "{controller=Home}/{action=Index}/{id?}")
+    pattern: "{controller=Produtos}/{action=Index}/{id?}")
     .WithStaticAssets();
-
 
 app.Run();

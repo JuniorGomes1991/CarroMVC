@@ -1,32 +1,21 @@
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
+using System.ComponentModel.DataAnnotations;
 
-namespace Carro_MVC.Models
+namespace Carro_MVC.Models;
+
+public class Carro
 {
-    public class Carro
-    {
-        
-        public int Id {get; set;}
+    public int Id { get; set; }
 
-        [Required]
-        public string Nome { get; set; }
+    [Required(ErrorMessage = "O nome é obrigatório.")]
+    public string Nome { get; set; } = string.Empty; // Inicializado com valor vazio padrão
 
-        public string Modelo { get; set; }
+    [Required(ErrorMessage = "O modelo é obrigatório.")]
+    public string Modelo { get; set; } = string.Empty; // Inicializado com valor vazio padrão
 
-        [Required]
-        public int Ano { get; set; }
+    public int Ano { get; set; }
 
-        [Required]
-        [Range(0, 10)]
-        public decimal Nota { get; set; }
-
-        public string Comentario { get; set; }
-
-    }
+    public string? Comentario { get; set; } // O '?' diz ao compilador que este campo PODE ser nulo
 }
-
 
 
 
