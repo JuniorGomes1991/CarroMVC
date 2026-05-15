@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Carro-MVC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b8348d47b40ade1aa7f34368bf0f0fa26aff3fb6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+85453ab1972f13fbde3ca98371996e7ebea73937")]
 [assembly: System.Reflection.AssemblyProductAttribute("Carro-MVC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Carro-MVC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
